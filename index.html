@@ -154,6 +154,7 @@ h1, h2, h3, p { margin-top: 0; }
   }
 }
 </style>
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 
@@ -217,7 +218,7 @@ h1, h2, h3, p { margin-top: 0; }
         <div class="frame-track">
           <div class="pool" aria-hidden="true"></div>
           <div class="frame">
-            <img src="images/hero-01.jpg" width="900" height="1600" alt="Man walking down a tree-lined street, then into warm sunlight">
+            <img src="images/hero-01.jpg" width="900" height="1600" fetchpriority="high" decoding="async" alt="Man walking down a tree-lined street, then into warm sunlight">
           </div>
         </div>
       </figure>
@@ -234,7 +235,7 @@ h1, h2, h3, p { margin-top: 0; }
       <div class="scroll-track">
         <div class="pool"></div>
         <div class="frame">
-          <img src="images/scene-01.jpg" width="900" height="1600" alt="">
+          <img src="images/scene-01.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="">
         </div>
       </div>
     </div>
@@ -276,19 +277,19 @@ h1, h2, h3, p { margin-top: 0; }
       <h2 class="h2" id="services-title">Three ways to bring your work forward.</h2>
       <div class="cards">
         <article class="card">
-          <img class="card-img" src="images/card-01.jpg" width="900" height="1600" alt="Cinema camera filming a street scene">
+          <img class="card-img" src="images/card-01.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Cinema camera filming a street scene">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="10" width="32" height="24" rx="2"/><path d="M6 16h32M6 28h32"/></svg>
           <h3>Films with a slow open</h3>
           <p>Short cuts shaped by sound and timing, planned from the first frame.</p>
         </article>
         <article class="card">
-          <img class="card-img" src="images/card-02.jpg" width="900" height="1600" alt="Milky Way over mountains with a tent glowing below">
+          <img class="card-img" src="images/card-02.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Milky Way over mountains with a tent glowing below">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="8" width="28" height="28" rx="1"/><circle cx="22" cy="22" r="6"/><path d="M8 36l8-8M36 36l-8-8"/></svg>
           <h3>Stills with a point of view</h3>
           <p>Photos and graphics lit and framed to match the feel of your brand.</p>
         </article>
         <article class="card">
-          <img class="card-img" src="images/card-03.jpg" width="900" height="1600" alt="Hand holding a phone showing a mountain trail video">
+          <img class="card-img" src="images/card-03.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Hand holding a phone showing a mountain trail video">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="8" width="32" height="26" rx="2"/><path d="M6 14h32"/><path d="M16 24l5 4 7-8"/></svg>
           <h3>Pages that move with the reader</h3>
           <p>Websites where motion guides the eye and never gets in the way.</p>
@@ -340,7 +341,7 @@ h1, h2, h3, p { margin-top: 0; }
   <section class="close" aria-labelledby="close-title">
     <div class="wrap">
       <div class="closing-card">
-        <img class="closing-img" src="images/closing-01.jpg" width="900" height="1600" alt="Palm trees and a small boat on a misty backwater">
+        <img class="closing-img" src="images/closing-01.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Palm trees and a small boat on a misty backwater">
         <h2 id="close-title">Ready to hang your story on the wall?</h2>
         <p>Tell us what you are making and who it is for. We will come back with a plan and a clear quote.</p>
         <a class="btn" href="#contact">Start a conversation</a>
@@ -359,5 +360,6 @@ h1, h2, h3, p { margin-top: 0; }
   </div>
 </footer>
 
+<script src="motion.js" defer></script>
 </body>
 </html>

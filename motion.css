@@ -1,0 +1,51 @@
+/* Motion layer: hero intro, scroll reveals, hover on the wall.
+   Everything here only runs when the reader has not asked for less motion.
+   Parallax uses the individual "translate" property so it never fights the
+   transform-based reveals and animations. */
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* Hero intro: the lit frame fades in while the photo settles from a slow zoom (Ken Burns) */
+  .hero .beam { animation: beamOn 2.2s ease-out .4s both; }
+  .hero .frame img { animation: heroZoom 2.8s cubic-bezier(.2, .6, .2, 1) .25s both; }
+  .hero .lede { animation: riseFade 1.1s ease-out 1.2s both; }
+
+  @keyframes beamOn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes heroZoom { from { opacity: 0; transform: scale(1.1); } to { opacity: 1; transform: scale(1); } }
+  @keyframes riseFade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+  /* Scroll reveals (state classes added by motion.js) */
+  .mo-reveal { transition: opacity .9s ease var(--mo-d, 0s), transform 1s cubic-bezier(.2, .7, .1, 1) var(--mo-d, 0s), box-shadow .5s ease; }
+  .mo-reveal:not(.is-visible) { opacity: 0; }
+
+  /* Wall photos fade up and scale in, staggered by column */
+  .wall .frame.mo-reveal:not(.is-visible) { transform: translate3d(0, 40px, 0) scale(.94); }
+
+  /* Feature cards slide in from alternating sides. This replaces the view-timeline slide from the page styles */
+  .card.mo-reveal { animation: none; }
+  .card:nth-child(odd) { --mo-x: -90px; }
+  .card:nth-child(even) { --mo-x: 90px; }
+  .card.mo-reveal:not(.is-visible) { transform: translate3d(var(--mo-x, 0px), 0, 0); }
+
+  /* Closing photo fades in last */
+  .closing-img.mo-reveal:not(.is-visible) { transform: translate3d(0, 32px, 0) scale(.97); }
+
+  /* Parallax on the hero frame and the closing photo (set by motion.js) */
+  .hero .frame, .closing-img { will-change: translate; }
+}
+
+/* Cards start off to the side before they slide in; clip them so nothing sticks out sideways on a phone */
+.services .cards { overflow-x: hidden; overflow-x: clip; }
+
+/* Hover on the wall photos: a slight zoom and a soft shadow, for mouse users only */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .wall .frame img { transition: transform .8s cubic-bezier(.2, .7, .1, 1); }
+  .wall .frame:hover img { transform: scale(1.05); }
+  .wall .frame:hover { box-shadow: 0 26px 50px -14px rgba(0, 0, 0, .9), inset 0 0 0 2px rgba(60, 38, 12, .6); }
+}
+
+/* Reduced motion: show everything in place, with no movement */
+@media (prefers-reduced-motion: reduce) {
+  .mo-reveal, .mo-reveal:not(.is-visible) { opacity: 1 !important; transform: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
