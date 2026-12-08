@@ -107,6 +107,16 @@ h1, h2, h3, p { margin-top: 0; }
 .closing-card p { margin: 0; color: var(--muted); max-width: 52ch; }
 .closing-card .btn { justify-self: start; }
 
+
+/* Photos */
+.frame img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.card-img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin: 0 0 1.2rem; border: 1px solid var(--line); }
+.wall-wrap { margin-top: clamp(3rem, 6vw, 4.5rem); }
+.wall { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.wall .frame { width: 100%; padding: 9px; }
+.closing-img { display: block; width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--line); justify-self: center; }
+@media (min-width: 900px) { .closing-card { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); align-items: center; } .closing-card .closing-img { grid-column: 2; grid-row: 1 / span 3; } }
+
 /* Footer */
 .foot { border-top: 1px solid var(--line); padding: 2.2rem 0 2.6rem; font-size: .9rem; color: var(--muted); }
 .foot .wrap { display: grid; gap: .5rem; }
@@ -207,10 +217,9 @@ h1, h2, h3, p { margin-top: 0; }
         <div class="frame-track">
           <div class="pool" aria-hidden="true"></div>
           <div class="frame">
-            <svg viewBox="0 0 400 500" role="img" aria-label="Placeholder artwork: a sunrise over hills"><use href="#art" width="400" height="500"/></svg>
+            <img src="images/hero-01.jpg" width="900" height="1600" alt="Man walking down a tree-lined street, then into warm sunlight">
           </div>
         </div>
-        <figcaption class="caption">Placeholder artwork. Swap in your own picture.</figcaption>
       </figure>
     </div>
   </section>
@@ -225,10 +234,40 @@ h1, h2, h3, p { margin-top: 0; }
       <div class="scroll-track">
         <div class="pool"></div>
         <div class="frame">
-          <svg viewBox="0 0 400 500"><use href="#art" width="400" height="500"/></svg>
+          <img src="images/scene-01.jpg" width="900" height="1600" alt="">
         </div>
       </div>
     </div>
+      <div class="wrap wall-wrap">
+        <div class="wall">
+          <div class="frame"><img src="images/wall-01.jpg" width="900" height="1600" loading="lazy" alt="Steaming cup of tea on a wooden table in warm lamplight"></div>
+          <div class="frame"><img src="images/wall-02.jpg" width="900" height="1600" loading="lazy" alt="Glowing video editing graphic with scissors, play button and music notes"></div>
+          <div class="frame"><img src="images/wall-03.jpg" width="900" height="1600" loading="lazy" alt="Film strip and timeline interface with colourful light trails"></div>
+          <div class="frame"><img src="images/wall-04.jpg" width="900" height="1600" loading="lazy" alt="Person editing video at a desk with two monitors"></div>
+          <div class="frame"><img src="images/wall-05.jpg" width="900" height="1600" loading="lazy" alt="Steaming tin cup on a stool in a spotlight"></div>
+          <div class="frame"><img src="images/wall-06.jpg" width="900" height="1600" loading="lazy" alt="Overhead view of a laptop, clapperboard, notebook and headphones"></div>
+          <div class="frame"><img src="images/wall-07.jpg" width="900" height="1600" loading="lazy" alt="Film reel, clapperboard and vintage camera on a table"></div>
+          <div class="frame"><img src="images/wall-08.jpg" width="900" height="1600" loading="lazy" alt="Editing setup at a desk in a cosy room"></div>
+          <div class="frame"><img src="images/wall-09.jpg" width="900" height="1600" loading="lazy" alt="Person working on a laptop beside a lamp"></div>
+          <div class="frame"><img src="images/wall-10.jpg" width="900" height="1600" loading="lazy" alt="Person with headphones editing at a cafe table"></div>
+          <div class="frame"><img src="images/wall-11.jpg" width="900" height="1600" loading="lazy" alt="Laptop on a terrace table at sunset with washing line"></div>
+          <div class="frame"><img src="images/wall-12.jpg" width="900" height="1600" loading="lazy" alt="Hands on a keyboard and mouse beside a glass of tea"></div>
+          <div class="frame"><img src="images/wall-13.jpg" width="900" height="1600" loading="lazy" alt="Mosque with minarets at sunset under a crescent moon"></div>
+          <div class="frame"><img src="images/wall-14.jpg" width="900" height="1600" loading="lazy" alt="Mountain valley with a turquoise river"></div>
+          <div class="frame"><img src="images/wall-15.jpg" width="900" height="1600" loading="lazy" alt="Street food stall in the rain at night"></div>
+          <div class="frame"><img src="images/wall-16.jpg" width="900" height="1600" loading="lazy" alt="Camel caravan crossing dunes at sunset"></div>
+          <div class="frame"><img src="images/wall-17.jpg" width="900" height="1600" loading="lazy" alt="Misty mountain valley with a river and pine forest"></div>
+          <div class="frame"><img src="images/wall-18.jpg" width="900" height="1600" loading="lazy" alt="Night street food stall with people in a lit market"></div>
+          <div class="frame"><img src="images/wall-19.jpg" width="900" height="1600" loading="lazy" alt="Camels and a rider crossing sand dunes at sunset"></div>
+          <div class="frame"><img src="images/wall-20.jpg" width="900" height="1600" loading="lazy" alt="Hand holding a clay cup at a train window"></div>
+          <div class="frame"><img src="images/wall-21.jpg" width="900" height="1600" loading="lazy" alt="Busy old bazaar lane with a rickshaw and shoppers"></div>
+          <div class="frame"><img src="images/wall-22.jpg" width="900" height="1600" loading="lazy" alt="Worker picking leaves on a green tea plantation"></div>
+          <div class="frame"><img src="images/wall-23.jpg" width="900" height="1600" loading="lazy" alt="Child flying a kite in a mustard field at sunrise"></div>
+          <div class="frame"><img src="images/wall-24.jpg" width="900" height="1600" loading="lazy" alt="Fishermen sorting a net on a boat at dawn"></div>
+          <div class="frame"><img src="images/wall-25.jpg" width="900" height="1600" loading="lazy" alt="Snowy village lanes with a dog in winter"></div>
+          <div class="frame"><img src="images/wall-26.jpg" width="900" height="1600" loading="lazy" alt="Night traffic with light trails under a bridge"></div>
+        </div>
+      </div>
   </section>
 
   <section class="services" id="services" aria-labelledby="services-title">
@@ -237,16 +276,19 @@ h1, h2, h3, p { margin-top: 0; }
       <h2 class="h2" id="services-title">Three ways to bring your work forward.</h2>
       <div class="cards">
         <article class="card">
+          <img class="card-img" src="images/card-01.jpg" width="900" height="1600" alt="Cinema camera filming a street scene">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="10" width="32" height="24" rx="2"/><path d="M6 16h32M6 28h32"/></svg>
           <h3>Films with a slow open</h3>
           <p>Short cuts shaped by sound and timing, planned from the first frame.</p>
         </article>
         <article class="card">
+          <img class="card-img" src="images/card-02.jpg" width="900" height="1600" alt="Milky Way over mountains with a tent glowing below">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="8" width="28" height="28" rx="1"/><circle cx="22" cy="22" r="6"/><path d="M8 36l8-8M36 36l-8-8"/></svg>
           <h3>Stills with a point of view</h3>
           <p>Photos and graphics lit and framed to match the feel of your brand.</p>
         </article>
         <article class="card">
+          <img class="card-img" src="images/card-03.jpg" width="900" height="1600" alt="Hand holding a phone showing a mountain trail video">
           <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="8" width="32" height="26" rx="2"/><path d="M6 14h32"/><path d="M16 24l5 4 7-8"/></svg>
           <h3>Pages that move with the reader</h3>
           <p>Websites where motion guides the eye and never gets in the way.</p>
@@ -298,6 +340,7 @@ h1, h2, h3, p { margin-top: 0; }
   <section class="close" aria-labelledby="close-title">
     <div class="wrap">
       <div class="closing-card">
+        <img class="closing-img" src="images/closing-01.jpg" width="900" height="1600" alt="Palm trees and a small boat on a misty backwater">
         <h2 id="close-title">Ready to hang your story on the wall?</h2>
         <p>Tell us what you are making and who it is for. We will come back with a plan and a clear quote.</p>
         <a class="btn" href="#contact">Start a conversation</a>
